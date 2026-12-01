@@ -1,0 +1,109 @@
+/* ---------------------------------------------------------------------------
+   Print stylesheet — used by "Print / Save as PDF" on every page, and
+   designed primarily for the Media Kit (/media-kit and /ar/media-kit).
+   --------------------------------------------------------------------------- */
+
+@page {
+  size: A4;
+  margin: 14mm 13mm 16mm;
+}
+
+@media print {
+  :root {
+    color-scheme: light !important;
+  }
+  html,
+  body {
+    background: #fff !important;
+    color: #1c211e !important;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+
+  /* Hide site chrome and interactive-only controls */
+  .no-print,
+  header[data-site-header],
+  footer[data-site-footer],
+  [data-skip-link],
+  nav[aria-label] details {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  main,
+  main > div {
+    padding: 0 !important;
+    background: #fff !important;
+  }
+  article.on-light {
+    background: #fff !important;
+  }
+
+  /* Neutralise dark sections */
+  .print-light,
+  .print-light * {
+    background: transparent !important;
+    color: #1c211e !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  .print-light .print-accent,
+  .print-accent {
+    color: #7a5c28 !important;
+  }
+  .print-light .print-bar {
+    background: #c6a46a !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-light .print-track {
+    background: #ece5d6 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-avoid-break,
+  .reading,
+  figure,
+  tr,
+  li {
+    break-inside: avoid;
+  }
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+    color: #1c211e !important;
+  }
+
+  .print-page-break {
+    break-before: page;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+  /* Show destinations of external links in print */
+  a[data-print-url]::after {
+    content: " (" attr(data-print-url) ")";
+    font-size: 8.5pt;
+    color: #4f5752;
+    word-break: break-all;
+  }
+
+  .reading {
+    border-top-color: #d8cfbd !important;
+  }
+
+  svg [data-print-hide] {
+    display: none;
+  }
+}
+
+.print-only {
+  display: none;
+}
