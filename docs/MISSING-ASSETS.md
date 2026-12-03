@@ -17,12 +17,14 @@ not photographs of Ejaz Hussain. The footer states this.
 | `falcon-tracking-transmitter.jpg` | Home "From the field" |
 | `falcon-transmitter-profile.jpg` | Sponsorships page (tracking equipment in use) |
 | `falcon-desert-sky.jpg` | Home "From the field" — cropped so the prey is not shown |
+| `falcon-bathing.jpg` (added later on December 3) | About page (responsible falconry) and the Responsible Falconry Policy page — cropped to remove the insect lamp |
 
 Supplied but **not used**, with reasons:
 - Falcon on a block perch eating — raw meat in the beak is not ideal for a premium advertiser page.
 - "Golden Falconry Heritage" banner — text and a different logo are baked into the image, and its
   city-skyline background is composited; the same portrait is used on its own instead.
 - A third near-identical transmitter photo.
+- A small (206 px) bathing-falcon image — too low resolution; the full-size version is used instead.
 
 ## Still optional
 

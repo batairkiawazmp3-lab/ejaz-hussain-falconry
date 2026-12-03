@@ -15,6 +15,7 @@ import ejazFalconEvent from "@/assets/photos/ejaz-falcon-event.jpg";
 import falconTrackingTransmitter from "@/assets/photos/falcon-tracking-transmitter.jpg";
 import falconTransmitterProfile from "@/assets/photos/falcon-transmitter-profile.jpg";
 import falconDesertSky from "@/assets/photos/falcon-desert-sky.jpg";
+import falconBathing from "@/assets/photos/falcon-bathing.jpg";
 
 export const photos = {
   ejazWhiteFalcon,
@@ -23,6 +24,7 @@ export const photos = {
   falconTrackingTransmitter,
   falconTransmitterProfile,
   falconDesertSky,
+  falconBathing,
 };
 
 export type PhotoKey = keyof typeof photos;

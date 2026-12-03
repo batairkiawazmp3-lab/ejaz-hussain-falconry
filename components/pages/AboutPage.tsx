@@ -87,24 +87,27 @@ export function AboutPage({ locale }: { locale: Locale }) {
       </Section>
 
       <Section tone="olive">
-        <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
-          <div>
-            <h2 className="text-2xl text-ivory md:text-3xl">{a.responsible.title}</h2>
-            <p className="measure mt-5 text-sand-soft/90">{a.responsible.body}</p>
-            <ButtonLink href={href(locale, "responsibleFalconry")} variant="quiet" className="mt-6">
-              {a.responsible.cta}
-            </ButtonLink>
-          </div>
-          <div>
-            <h2 className="text-2xl text-ivory md:text-3xl">{a.objectives.title}</h2>
-            <ul className="mt-6 space-y-3">
-              {a.objectives.items.map((o) => (
-                <li key={o} className="grid grid-cols-[auto_1fr] gap-x-4 text-sand-soft/90">
-                  <span aria-hidden="true" className="mt-2.5 size-2 rotate-45 bg-gold" />
-                  {o}
-                </li>
-              ))}
-            </ul>
+        <div className="grid gap-12 md:grid-cols-[5fr_7fr] lg:gap-20">
+          <PhotoFigure k="falconBathing" locale={locale} sizes="(min-width: 768px) 38vw, 90vw" className="mx-auto w-full max-w-sm md:max-w-none" />
+          <div className="space-y-14">
+            <div>
+              <h2 className="text-2xl text-ivory md:text-3xl">{a.responsible.title}</h2>
+              <p className="measure mt-5 text-sand-soft/90">{a.responsible.body}</p>
+              <ButtonLink href={href(locale, "responsibleFalconry")} variant="quiet" className="mt-6">
+                {a.responsible.cta}
+              </ButtonLink>
+            </div>
+            <div>
+              <h2 className="text-2xl text-ivory md:text-3xl">{a.objectives.title}</h2>
+              <ul className="mt-6 space-y-3">
+                {a.objectives.items.map((o) => (
+                  <li key={o} className="grid grid-cols-[auto_1fr] gap-x-4 text-sand-soft/90">
+                    <span aria-hidden="true" className="mt-2.5 size-2 rotate-45 bg-gold" />
+                    {o}
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </Section>

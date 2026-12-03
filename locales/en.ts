@@ -939,6 +939,10 @@ export const en = {
       alt: "A falcon standing in the open desert under a clear blue sky",
       caption: "In the open desert.",
     },
+    falconBathing: {
+      alt: "A falcon standing in a shallow dish of water to bathe",
+      caption: "Bathing — part of everyday falcon care.",
+    },
   } as Record<string, { alt: string; caption: string }>,
   field: {
     title: "From the field",

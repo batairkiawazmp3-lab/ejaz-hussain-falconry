@@ -2,6 +2,7 @@ import { site, type Locale } from "@/config/site";
 import { legalEn, legalLastUpdated, type LegalKey } from "@/content/legal.en";
 import { legalAr } from "@/content/legal.ar";
 import { Section } from "@/components/ui/Section";
+import { PhotoFigure } from "@/components/ui/Photo";
 import { formatDate } from "@/lib/format";
 import { getContext } from "@/lib/i18n";
 
@@ -34,6 +35,9 @@ export function LegalPage({ locale, doc }: { locale: Locale; doc: LegalKey }) {
         </div>
       </section>
       <Section tone="paper">
+        {doc === "responsibleFalconry" ? (
+          <PhotoFigure k="falconBathing" locale={locale} light aspect="aspect-[4/3]" position="50% 25%" sizes="(min-width: 768px) 672px, 92vw" className="mx-auto mb-12 max-w-[42rem]" />
+        ) : null}
         <article className="prose-legal mx-auto max-w-[42rem] text-ink-soft">
           {content.intro.map((p) => (
             <p key={p} className="text-lg text-ink">
