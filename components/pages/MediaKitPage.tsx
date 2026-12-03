@@ -80,8 +80,8 @@ export function MediaKitPage({ locale }: { locale: Locale }) {
             <h1 id="page-title" className="max-w-2xl text-3xl text-ivory md:text-4xl">
               {mk.hero.title}
             </h1>
-            <div className="relative aspect-[4/5] w-36 overflow-hidden rounded-b-[3px] rounded-t-full border border-gold/45 md:w-44 print:w-32">
-              <Photo k="ejazWhiteFalcon" locale={locale} sizes="180px" position="50% 20%" />
+            <div className="relative aspect-[4/5] w-36 overflow-hidden rounded-[3px] border border-gold/45 md:w-44 print:w-32">
+              <Photo k="ejazWhiteFalcon" locale={locale} sizes="180px" position="50% 0%" />
             </div>
           </div>
           <dl className="mt-8 grid gap-x-8 gap-y-4 text-sm sm:grid-cols-2 lg:grid-cols-4">

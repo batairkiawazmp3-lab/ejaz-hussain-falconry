@@ -2,7 +2,7 @@ import type { Locale } from "@/config/site";
 import { Photo } from "@/components/ui/Photo";
 
 /**
- * Hero visual: Ejaz Hussain's portrait in an arched frame, set inside
+ * Hero visual: Ejaz Hussain's portrait centred inside
  * GPS / radio-telemetry range rings with bearing ticks.
  */
 export function TelemetryArt({ locale }: { locale: Locale }) {
@@ -62,9 +62,15 @@ export function TelemetryArt({ locale }: { locale: Locale }) {
           <circle cx="62" cy="378" r="2.5" opacity="0.5" />
         </g>
       </svg>
-      {/* Arched portrait */}
-      <div className="absolute inset-x-[19%] bottom-[3%] top-[11%] overflow-hidden rounded-b-[4px] rounded-t-full border border-gold/45 bg-olive-deep shadow-[0_30px_60px_-20px_rgba(0,0,0,0.7)]">
-        <Photo k="ejazWhiteFalcon" locale={locale} priority sizes="(min-width: 1024px) 340px, 62vw" position="50% 20%" />
+      {/* Portrait, centred on the rings, with viewfinder corner brackets */}
+      <div className="absolute left-1/2 top-1/2 aspect-[4/5] w-[56%] -translate-x-1/2 -translate-y-1/2">
+        <div className="absolute inset-0 overflow-hidden rounded-[3px] bg-olive-deep shadow-[0_30px_60px_-20px_rgba(0,0,0,0.75)] ring-1 ring-gold/40">
+          <Photo k="ejazWhiteFalcon" locale={locale} priority sizes="(min-width: 1024px) 280px, 55vw" position="50% 0%" />
+        </div>
+        <span aria-hidden="true" className="absolute -left-3 -top-3 size-5 border-l-2 border-t-2 border-gold" />
+        <span aria-hidden="true" className="absolute -right-3 -top-3 size-5 border-r-2 border-t-2 border-gold" />
+        <span aria-hidden="true" className="absolute -bottom-3 -left-3 size-5 border-b-2 border-l-2 border-gold" />
+        <span aria-hidden="true" className="absolute -bottom-3 -right-3 size-5 border-b-2 border-r-2 border-gold" />
       </div>
     </div>
   );
