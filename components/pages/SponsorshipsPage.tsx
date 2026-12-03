@@ -1,6 +1,7 @@
 import type { Locale } from "@/config/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { PageHero } from "@/components/ui/PageHero";
+import { PhotoFigure } from "@/components/ui/Photo";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { serviceIcons, serviceKeys } from "@/components/sections/ServiceGrid";
@@ -46,11 +47,14 @@ export function SponsorshipsPage({ locale }: { locale: Locale }) {
       </Section>
 
       <Section tone="olive" labelledBy="rights">
-        <div className="max-w-3xl border-s-2 border-gold/60 ps-6">
-          <h2 id="rights" className="text-2xl text-ivory md:text-3xl">
-            {sp.rightsTitle}
-          </h2>
-          <p className="mt-4 text-lg text-sand-soft/90">{sp.rightsBody}</p>
+        <div className="grid items-center gap-12 lg:grid-cols-[7fr_5fr] lg:gap-16">
+          <PhotoFigure k="falconTransmitterProfile" locale={locale} aspect="aspect-[3/2]" sizes="(min-width: 1024px) 55vw, 92vw" />
+          <div className="border-s-2 border-gold/60 ps-6">
+            <h2 id="rights" className="text-2xl text-ivory md:text-3xl">
+              {sp.rightsTitle}
+            </h2>
+            <p className="mt-4 text-lg text-sand-soft/90">{sp.rightsBody}</p>
+          </div>
         </div>
       </Section>
 

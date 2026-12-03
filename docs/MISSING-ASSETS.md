@@ -4,15 +4,33 @@ The website is complete and publishable without these items. Where an asset is m
 uses original illustrations (a falcon silhouette, telemetry rings and dune shapes) that are clearly
 not photographs of Ejaz Hussain. The footer states this.
 
-## Media assets (optional but recommended)
+## Photographs
+
+**Added (December 3, 2026)** — supplied by Ejaz Hussain Falconry and now used on the site
+(files in `assets/photos/`, cropped and resized, location metadata removed):
+
+| File | Used on |
+|---|---|
+| `ejaz-white-falcon.jpg` | Home hero (arched portrait), Media Kit cover, social-share image |
+| `ejaz-falcon-event.jpg` | Home, "About the creator" |
+| `ejaz-falcon-embrace.jpg` | About page; Home "From the field" |
+| `falcon-tracking-transmitter.jpg` | Home "From the field" |
+| `falcon-transmitter-profile.jpg` | Sponsorships page (tracking equipment in use) |
+| `falcon-desert-sky.jpg` | Home "From the field" — cropped so the prey is not shown |
+
+Supplied but **not used**, with reasons:
+- Falcon on a block perch eating — raw meat in the beak is not ideal for a premium advertiser page.
+- "Golden Falconry Heritage" banner — text and a different logo are baked into the image, and its
+  city-skyline background is composited; the same portrait is used on its own instead.
+- A third near-identical transmitter photo.
+
+## Still optional
 
 | Asset | Where it would be used | How to add it |
 |---|---|---|
-| Authorised portfolio thumbnails (3 images, portrait 4:5 or 9:16, ≥ 800 px wide, JPG/WebP) | Portfolio cards on Home and Portfolio pages | Save in `public/images/portfolio/`, set `thumbnail` in `data/portfolio.ts` |
-| Authorised photograph(s) of Ejaz Hussain with a falcon | Could replace the hero illustration or appear on the About page | Supply the file; a developer can add it to `components/pages/HomePage.tsx` / `AboutPage.tsx` |
+| Authorised thumbnails for the 3 portfolio Reels (portrait 4:5 or 9:16, ≥ 800 px wide) | Portfolio cards — photos above were **not** used as thumbnails because they are not frames from those Reels | Save in `public/images/portfolio/`, set `thumbnail` in `data/portfolio.ts` |
 | Official logo (if one exists) | Header, footer, media kit, `public/logo.png`, `public/icon.svg` | Currently a typography-based identity with an original falcon mark |
-| Confirmed categories for each portfolio Reel | Category label on portfolio cards | Set `category` in `data/portfolio.ts` (e.g. `"equipment"`) |
-| Short reviewed titles for each portfolio Reel (EN + AR) | Card titles (currently "Portfolio Reel 1/2/3") | Set `titleEn` / `titleAr` only after the video has been reviewed |
+| Confirmed categories and reviewed titles for each portfolio Reel | Portfolio cards | Set `category`, `titleEn`, `titleAr` in `data/portfolio.ts` |
 
 ## Facts to confirm with the owner
 

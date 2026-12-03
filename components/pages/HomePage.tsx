@@ -1,6 +1,7 @@
 import type { Locale } from "@/config/site";
 import { ButtonLink } from "@/components/ui/Button";
 import { HorizonLines } from "@/components/ui/HorizonLines";
+import { Photo, PhotoFigure } from "@/components/ui/Photo";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { AgeChart, CountryChart } from "@/components/sections/AudienceCharts";
 import { FinalCta } from "@/components/sections/FinalCta";
@@ -41,8 +42,8 @@ export function HomePage({ locale }: { locale: Locale }) {
                 </ButtonLink>
               </div>
             </div>
-            <div className="mx-auto w-full max-w-[26rem] lg:max-w-none">
-              <TelemetryArt label={h.hero.artLabel} />
+            <div className="mx-auto w-full max-w-[24rem] lg:max-w-[30rem]">
+              <TelemetryArt locale={locale} />
             </div>
           </div>
           <div className="mt-14 md:mt-16">
@@ -53,18 +54,21 @@ export function HomePage({ locale }: { locale: Locale }) {
 
       {/* About preview */}
       <Section tone="olive" labelledBy="about-preview">
-        <div className="grid gap-8 lg:grid-cols-[5fr_7fr] lg:gap-16">
+        <div className="grid items-center gap-10 md:grid-cols-[5fr_7fr] lg:gap-16">
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-[3px] md:max-w-none">
+            <Photo k="ejazFalconEvent" locale={locale} sizes="(min-width: 768px) 38vw, 90vw" position="50% 30%" />
+          </div>
           <div>
             <p className="mb-3 text-sm font-semibold text-gold">{h.about.eyebrow}</p>
             <h2 id="about-preview" className="text-2xl text-ivory md:text-3xl">
               {h.about.title}
             </h2>
-          </div>
-          <div className="measure space-y-4 text-lg text-sand-soft/90">
-            {h.about.body.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-            <ButtonLink href={href(locale, "about")} variant="quiet" className="mt-2">
+            <div className="measure mt-6 space-y-4 text-lg text-sand-soft/90">
+              {h.about.body.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+            <ButtonLink href={href(locale, "about")} variant="quiet" className="mt-4">
               {h.about.cta}
             </ButtonLink>
           </div>
@@ -85,6 +89,24 @@ export function HomePage({ locale }: { locale: Locale }) {
             </li>
           ))}
         </ul>
+      </Section>
+
+      {/* From the field */}
+      <Section tone="dark" labelledBy="field-title" className="pt-0! md:pt-0!">
+        <div className="border-t border-line pt-16 md:pt-20">
+          <SectionHeading id="field-title" title={d.field.title} intro={d.field.intro} />
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <PhotoFigure k="falconTrackingTransmitter" locale={locale} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw" />
+            <PhotoFigure k="falconDesertSky" locale={locale} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw" position="35% 50%" />
+            <PhotoFigure
+              k="ejazFalconEmbrace"
+              locale={locale}
+              sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
+              position="50% 40%"
+              className="sm:col-span-2 lg:col-span-1"
+            />
+          </div>
+        </div>
       </Section>
 
       {/* Featured portfolio */}

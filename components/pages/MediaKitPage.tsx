@@ -4,6 +4,7 @@ import { caseStudies } from "@/data/case-studies";
 import { engagementToViewsRatio, period28, profileSnapshot } from "@/data/stats";
 import { portfolio } from "@/data/portfolio";
 import { Logo } from "@/components/ui/Logo";
+import { Photo } from "@/components/ui/Photo";
 import { SourceNote } from "@/components/ui/Section";
 import { AgeChart, CountryChart } from "@/components/sections/AudienceCharts";
 import { CaseStudyMetrics } from "@/components/sections/CaseStudyBlock";
@@ -75,9 +76,14 @@ export function MediaKitPage({ locale }: { locale: Locale }) {
               {fill(d.common.checkedOn, { date: formatDate(profileSnapshot.checkedOn, locale) })}
             </p>
           </div>
-          <h1 id="page-title" className="mt-10 max-w-3xl text-3xl text-ivory md:text-4xl print:mt-5">
-            {mk.hero.title}
-          </h1>
+          <div className="mt-10 grid items-end gap-8 sm:grid-cols-[1fr_auto] print:mt-5">
+            <h1 id="page-title" className="max-w-2xl text-3xl text-ivory md:text-4xl">
+              {mk.hero.title}
+            </h1>
+            <div className="relative aspect-[4/5] w-36 overflow-hidden rounded-b-[3px] rounded-t-full border border-gold/45 md:w-44 print:w-32">
+              <Photo k="ejazWhiteFalcon" locale={locale} sizes="180px" position="50% 20%" />
+            </div>
+          </div>
           <dl className="mt-8 grid gap-x-8 gap-y-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
             {[
               [mk.creatorLabel, locale === "ar" ? site.brand.creatorAr : site.brand.creator],

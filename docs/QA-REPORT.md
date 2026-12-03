@@ -109,3 +109,20 @@ print margins were dark — print now forces a light colour scheme; a stat could
 | Safari / Firefox rendering | Only Chromium available | Quick check on iPhone Safari recommended |
 | Screen-reader testing with NVDA / VoiceOver | Not available; automated axe checks and semantic structure were verified | Optional manual check |
 | Native-speaker proofreading of Arabic | Arabic was written professionally but not reviewed by a second person | Have a Gulf-region Arabic speaker read the Arabic pages before launch |
+
+---
+
+## Update — December 3, 2026: authorised photographs added
+
+Re-run after adding six supplied photographs (hero, About, Sponsorships, Media Kit, field gallery,
+share image):
+
+- `next build`, TypeScript, `npm run check:content`: ✅ pass
+- All 30 pages: 0 axe WCAG violations, 0 broken links, 0 console errors, no overflow at 360 px,
+  unique titles/descriptions — ✅ 0 failures
+- Interaction tests: ✅ 33 passed, 0 failed
+- All photos have English and Arabic alt text; location (EXIF) metadata removed; served as
+  responsive AVIF/WebP via Next.js with blur placeholders (CLS remains 0)
+- Lighthouse mobile: `/` 91, `/ar` 89, `/about` 91, `/media-kit` 92 (Accessibility, Best Practices,
+  SEO 100 each; LCP 3.0–3.2 s, CLS 0). Desktop `/`: 100 / 100 / 100 / 100.
+- PDF media kits regenerated (5 pages each) with the cover portrait.

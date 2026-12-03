@@ -163,7 +163,6 @@ export const en = {
       subheadline: "Partner with Ejaz Hussain Falconry",
       description:
         "Connect your brand with an established international audience through authentic falconry media, original product demonstrations and professional sponsored content.",
-      artLabel: "Illustration: a falcon in flight over desert dunes with telemetry rings",
     },
     about: {
       eyebrow: "About the creator",
@@ -915,6 +914,37 @@ export const en = {
     ],
   },
 
+  photos: {
+    ejazWhiteFalcon: {
+      alt: "Ejaz Hussain holding a white falcon",
+      caption: "Ejaz Hussain with a white falcon.",
+    },
+    ejazFalconEmbrace: {
+      alt: "Ejaz Hussain holding a falcon close, wearing a falconry glove",
+      caption: "Ejaz Hussain with one of his falcons.",
+    },
+    ejazFalconEvent: {
+      alt: "Ejaz Hussain at an event with a falcon on his glove",
+      caption: "Handling a falcon at a falconry event.",
+    },
+    falconTrackingTransmitter: {
+      alt: "A falcon facing the camera, fitted with a blue tracking transmitter",
+      caption: "A falcon fitted with a tracking transmitter.",
+    },
+    falconTransmitterProfile: {
+      alt: "A dark falcon in profile on open ground, with a blue tracking transmitter visible on its back",
+      caption: "Tracking equipment in real use — the kind of product a demonstration can show.",
+    },
+    falconDesertSky: {
+      alt: "A falcon standing in the open desert under a clear blue sky",
+      caption: "In the open desert.",
+    },
+  } as Record<string, { alt: string; caption: string }>,
+  field: {
+    title: "From the field",
+    intro: "Photographs from Ejaz Hussain's own falconry work.",
+  },
+
   footer: {
     tagline: "Falconry digital media, sponsored content and international brand partnerships.",
     explore: "Explore",
@@ -924,7 +954,7 @@ export const en = {
     statsNote:
       "Statistics are historical figures from Facebook reporting for the dates shown. No views, reach or sales are guaranteed.",
     rights: "© {year} Ejaz Hussain Falconry. All rights reserved.",
-    artNote: "Illustrations are original artwork, not photographs of Ejaz Hussain.",
+    artNote: "Photographs © Ejaz Hussain Falconry. Illustrations are original artwork.",
   },
 
   notFound: {

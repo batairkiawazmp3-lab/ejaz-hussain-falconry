@@ -70,6 +70,7 @@ number in more than one place.
 | Any English text on the site (headings, buttons, FAQ, email templates, SEO titles) | `locales/en.ts` |
 | Any Arabic text on the site | `locales/ar.ts` |
 | Privacy Policy, Terms, Advertising Disclosure, Responsible Falconry (EN / AR) | `content/legal.en.ts`, `content/legal.ar.ts` |
+| Photos and their captions | `assets/photos/`, `data/photos.ts`, `locales/*.ts` → `photos` |
 | Colours, fonts, spacing | `app/globals.css` (design tokens at the top) |
 | Print / PDF layout | `styles/print.css` |
 
@@ -97,11 +98,16 @@ and forget the Arabic, `npm run build` will stop with a TypeScript error that na
 Packages without a price continue to show "Request a Quote". Never publish Meta payout or
 monetisation figures.
 
-### Adding authorised photos
+### Photos
 
-Put image files in `public/images/` (see `public/images/README.md`). For a portfolio thumbnail set
+Site photographs live in `assets/photos/` and are registered in `data/photos.ts`; their alt text and
+captions (English and Arabic) are in `locales/*.ts` under `photos`. To swap a photo, replace the file
+with one of a similar shape and the same name. Next.js serves them automatically as responsive
+AVIF/WebP. Remove location (EXIF) data from new photos before adding them.
+
+For a portfolio thumbnail put the image in `public/images/portfolio/` and set
 `thumbnail: "/images/portfolio/your-file.jpg"` on that Reel in `data/portfolio.ts`. Only use images
-that Ejaz Hussain has authorised.
+that Ejaz Hussain has authorised, and only real frames from that Reel.
 
 ### Adding a new page
 
